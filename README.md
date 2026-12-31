@@ -17,6 +17,10 @@
 
 An authentic, reverse-engineered enhancement for the official **Nothing X** Android application (`com.nothing.smartcenter`). It seamlessly embeds a custom **Sleep Timer & Smart Alarm card** into Nothing X's **Health** menu, delivers real-time watch telemetry (Heart Rate, Blood Oxygen, Steps, Stress) with zero lag, and introduces an intelligent **Awake Watchdog** and **6-Wave Watch Wake-Up Alarm Burst** for the **CMF Watch Pro 2**.
 
+[![A sleep timer counts down on the phone, then the watch vibrates in waves.](media/brag.gif)](media/brag.mp4)
+
+[Watch the video with sound](media/brag.mp4)
+
 ---
 
 ## 📸 Screenshots Gallery
